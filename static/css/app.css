@@ -80,7 +80,7 @@ a.blog-title {
 
 a.blog-title,
 a.blog-title:visited {
-	color: var(--brand-fgcolor);
+	color: var(--linkcolor);
 }
 
 a {	color: var(--linkcolor); }
@@ -104,7 +104,7 @@ a.header-link:hover
 {
     font-size: 19px;
     font-weight: 400;
-    color: var(--brand-fgcolor);
+    color: var(--linkcolor);
 }
 
 .the-article .posted-on {
