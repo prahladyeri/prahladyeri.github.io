@@ -1,11 +1,12 @@
 :root {
-  --main-font: corbel, 'Quicksand', 'Segoe UI', sans-serif;
-  --heading-font: 'corbel', cursive;
-  --bgcolor: #fef6e4;
-  --fgcolor: #2a2a2a;
-  --linkcolor: #ff6699;
+    --main-font: 'corbel', tahoma, serif;
+    --heading-font: 'corbel', serif;
+    --bgcolor: #f5deb3;
+    --fgcolor: #3b3b3b;
+    --linkcolor: #a52a2a;
 	
-	--visited-linkcolor: color-mix(in srgb, var(--linkcolor) 80%, var(--fgcolor)); 
+	/* --visited-linkcolor: color-mix(in srgb, var(--linkcolor) 80%, var(--fgcolor));  */
+  --visited-linkcolor: var(--linkcolor);
 }
 
 /* start: bootstrap shortcuts */
