@@ -1,3 +1,12 @@
+/* Default save state as on 2027-01-01 */
+:root {
+  --main-font: 'Sitka Text', 'Bahnschrift', 'Segoe UI', sans-serif;
+  --heading-font: 'Sitka Text', 'Bahnschrift', 'Segoe UI', sans-serif;
+  --bgcolor: #f5f5f5;
+  --fgcolor: #505050;
+  --linkcolor: #1a237e;  
+}
+
 /* Clean Minimalist (Soft & Professional) */
 :root {
     --main-font: 'Lora', 'Segoe UI', serif;
