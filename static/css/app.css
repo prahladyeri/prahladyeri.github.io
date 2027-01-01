@@ -1,12 +1,10 @@
 :root {
-  --main-font: 'Calibri', serif;
-  --heading-font: 'Calibri', sans-serif;
-  --bgcolor: #ffffff;
-  --fgcolor: #333333;
-  --linkcolor: #007bff;
+  --main-font: corbel, 'Quicksand', 'Segoe UI', sans-serif;
+  --heading-font: 'Dancing Script', cursive;
+  --bgcolor: #fef6e4;
+  --fgcolor: #2a2a2a;
+  --linkcolor: #ff6699;
 	
-	--brand-font: "arial black";
-	--brand-fgcolor: #616161; /*lightslategrey;*/
 	--visited-linkcolor: color-mix(in srgb, var(--linkcolor) 80%, var(--fgcolor)); 
 }
 
@@ -75,7 +73,7 @@ tr:nth-child(even) {
 
 a.blog-title {
 	font-size: 3rem;
-	font-family: var(--brand-font);
+	font-family: "arial black";
 	text-decoration: none;
 }
 
