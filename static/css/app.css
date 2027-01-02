@@ -105,6 +105,7 @@ a.header-link:hover
     font-size: 19px;
     font-weight: 400;
     color: rgb(59, 59, 59);
+    font-family: "cascadia code", consolas, monospace;
 }
 
 .the-article .posted-on {
